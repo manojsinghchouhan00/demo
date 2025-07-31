@@ -58,7 +58,6 @@ function App() {
 
   return (
     <BrowserRouter>
-      <userData.Provider value={[count, setCount, names, setNames]}>
         <Dashboard />
         <h1>The heading of indore</h1>
         <hr />
@@ -73,7 +72,7 @@ function App() {
           <Route path='/homefun' element={<HomeFun color={color} />} />
           <Route path='/aboutfun' element={<AboutFun />} />
           <Route path='/lcm' element={<LifeCycleMethod name="Avinash" />} />
-          <Route path='/god' element={<GetOneCard />} />
+          {/* <Route path='/god' element={<GetOneCard />} />
           <Route path='/god/:pid' element={<GetOneCard />} />
           <Route path='/data' element={<Data />} />
           <Route path='/formsdata' element={<FormsData />} />
@@ -81,12 +80,12 @@ function App() {
 
           <Route path='/adduser' element={<AddUser />} />
           <Route path='/reducer' element={<UseReducerHooks />} />
-          <Route path='/tkart' element={<TailwindKart />} />
+          <Route path='/tkart' element={<TailwindKart />} /> */}
 
 
           <Route path='*' element={<h1>404 PAGE NOT FOUND...</h1>} />
         </Routes>
-      </userData.Provider>
+      {/* </userData.Provider> */}
 
     </BrowserRouter>
   );
