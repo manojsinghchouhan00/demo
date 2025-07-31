@@ -15,6 +15,7 @@ import { createContext, useCallback, useMemo, useState } from 'react';
 import UseReducerHooks from './funcComponet/UseReducerHooks';
 import UseCallbackFunction from './funcComponet/UseCallbackFunction';
 import TailwindKart from './funcComponet/TailwindKart';
+import "./App.css"
 
 export const userData = createContext();
 
