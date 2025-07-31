@@ -59,6 +59,7 @@ function App() {
     <BrowserRouter>
       <userData.Provider value={[count, setCount, names, setNames]}>
         <Dashboard />
+        <h1>The heading of indore</h1>
         <hr />
         <UseCallbackFunction name={name} getData={getData} />
         <hr />
